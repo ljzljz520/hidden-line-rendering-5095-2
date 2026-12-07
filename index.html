@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>隐线虚线技术插图 · 两片板交叠支架</title>
+  <link rel="stylesheet" href="./src/ui/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <strong>隐线 / 虚线技术插图工作台</strong>
+      <span class="sub">解析实交区间 · 独立截面核对 · 边段身份追踪</span>
+    </div>
+    <nav class="hashnav">
+      <a href="#/bracket">技术插图视窗 · 两片板支架</a>
+      <a href="#/cylinder">圆柱穿正方板</a>
+      <a href="#/help">打开方式 / 验收说明</a>
+    </nav>
+  </header>
+
+  <!-- 首页 / 帮助：写清如何打开视窗与载入支架 -->
+  <section id="page-home" class="page">
+    <div class="home-card">
+      <h1>由两片板交叠的支架 — 隐线分段技术插图</h1>
+      <p class="lead">
+        本应用在浏览器里对正投影三维模型做<strong>隐线消除</strong>：轮廓边按
+        <em>边段可见区间</em>分成实线与虚线，虚线在同一条边上保持连续相位。
+        遮挡判定基于解析的线段-三角形实交区间，并由一条完全独立的视线射线截面复核。
+      </p>
+
+      <h2>怎样打开技术插图视窗并载入支架</h2>
+      <ol class="steps">
+        <li>在项目根目录启动静态服务器：<code>python3 -m http.server 8000</code></li>
+        <li>浏览器打开 <code>http://localhost:8000/</code>（ES Module 需经 http，不要用 file:// 直开）</li>
+        <li>点击右上角 <a href="#/bracket">技术插图视窗 · 两片板支架</a>，或直接访问
+          <code>http://localhost:8000/#/bracket</code>，支架以固定可重复参数自动载入</li>
+        <li>在视窗内拖拽即可转动正投影模型；右侧面板切换分段模式、容差与孔口半像素前移</li>
+      </ol>
+
+      <h2>支架几何（可重复输入）</h2>
+      <ul class="facts" id="home-facts"></ul>
+
+      <h2>验收时要看的输出（编号与视窗角标一一对应）</h2>
+      <ol class="acceptance" id="home-acceptance"></ol>
+
+      <p class="lead">
+        进入视窗后，每个输出区域左上角都有同款编号角标；右侧「验收清单」会实时显示
+        当前帧的量化结果。命令行还可运行 <code>node tests/engine.test.js</code> 复核 11 条引擎性质。
+      </p>
+      <p>
+        <a class="bigbtn" href="#/bracket">打开技术插图视窗 →</a>
+        <a class="bigbtn ghost" href="#/cylinder">圆柱穿正方板（手画遮挡次序）</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- 技术插图视窗 -->
+  <section id="page-app" class="page hidden">
+    <div class="workbench">
+      <div class="canvas-wrap">
+        <div class="badge" data-badge="1">① 技术插图视窗（实/虚线成图）</div>
+        <canvas id="main-canvas" width="720" height="620"></canvas>
+        <div class="canvas-hint">拖拽旋转 · 滚轮缩放 · 点击边段查看身份</div>
+
+        <div class="subcanvases">
+          <figure>
+            <div class="badge sm" data-badge="2">② 出图比例 1×</div>
+            <canvas id="scale-1" width="300" height="240"></canvas>
+          </figure>
+          <figure>
+            <div class="badge sm" data-badge="3">③ 出图比例 2×</div>
+            <canvas id="scale-2" width="300" height="240"></canvas>
+          </figure>
+        </div>
+      </div>
+
+      <aside class="panel">
+        <div class="badge sm" data-badge="4">④ 控制与载入</div>
+        <h3 id="sample-title">—</h3>
+        <p class="note" id="sample-note"></p>
+
+        <label class="ctl">
+          素材（绘制区域）
+          <select id="sample-select">
+            <option value="bracket">由两片板交叠的支架</option>
+            <option value="cylinder">圆柱穿过正方板</option>
+          </select>
+        </label>
+
+        <label class="ctl">
+          分段模式
+          <select id="mode-select">
+            <option value="analytic">精确分段（解析实交区间）</option>
+            <option value="tolerance">容差合并（印刷网点容差）</option>
+            <option value="naive">逐交点切分（假断笔对照）</option>
+          </select>
+        </label>
+
+        <label class="ctl">
+          深度容差 epsDepth = <span id="eps-val">1e-7</span>
+          <input type="range" id="eps-depth" min="-9" max="0" step="0.1" value="-7" />
+        </label>
+
+        <label class="ctl">
+          合并间隙 mergeTol = <span id="tol-val">0.00</span>
+          <input type="range" id="merge-tol" min="0" max="0.3" step="0.005" value="0" />
+        </label>
+
+        <label class="ctl check">
+          <input type="checkbox" id="half-px" />
+          孔口相对观察者前移半像素（仅 aperture 面）
+        </label>
+        <label class="ctl check">
+          <input type="checkbox" id="show-section" checked />
+          显示独立截面实交条带
+        </label>
+
+        <div class="btn-row">
+          <button id="play-btn">暂停转动</button>
+          <button id="step-btn">单帧步进</button>
+          <button id="reset-btn">复位视角</button>
+        </div>
+
+        <div class="badge sm" data-badge="5">⑤ 分段统计（本帧）</div>
+        <div id="stats" class="stats"></div>
+
+        <div class="badge sm" data-badge="6">⑥ 边段身份 / 虚线跳变归因</div>
+        <div id="identity" class="identity">点击画布上的边段查看身份与逐帧变化。</div>
+
+        <div class="badge sm" data-badge="7">⑦ 独立截面实交区间</div>
+        <canvas id="section-canvas" width="320" height="120"></canvas>
+
+        <div class="badge sm" data-badge="8">⑧ 解析交点审计（查漏实线）</div>
+        <ul id="audit" class="audit"><li class="muted">审计中…</li></ul>
+
+        <div class="badge sm" data-badge="9">⑨ 半像素探针 / 帧间翻转</div>
+        <div id="probe" class="probe muted">未运行探针。</div>
+      </aside>
+    </div>
+  </section>
+
+  <footer class="footer">
+    隐线引擎为零依赖原生 ES Module · 几何核心由 <code>node tests/engine.test.js</code> 验证
+  </footer>
+
+  <script type="module" src="./src/ui/app.js"></script>
+</body>
+</html>

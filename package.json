@@ -1,0 +1,12 @@
+{
+  "name": "hidden-line-technical-illustration",
+  "version": "1.0.0",
+  "description": "隐线/虚线技术插图：两片板交叠支架的解析实交区间隐线消除与独立截面核对",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "test": "node tests/engine.test.js",
+    "test:ui": "node tests/ui.smoke.js"
+  },
+  "license": "MIT"
+}
