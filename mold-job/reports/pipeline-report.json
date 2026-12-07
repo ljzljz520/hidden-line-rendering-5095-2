@@ -1,0 +1,78 @@
+{
+  "serial": "6d10d38c-39eb-4d47-abef-318a32be6aeb",
+  "paperReadSerial": "6d10d38c-39eb-4d47-abef-318a32be6aeb",
+  "dieFaceTrapRead": "bea6eb23a813-feba-74d4-be93-c83d01d6",
+  "reversedSerial": "bea6eb23a813-feba-74d4-be93-c83d01d6",
+  "gitSubjectMatches": true,
+  "yinYangFrontParity": {
+    "equal": true,
+    "yinEdges": 2952,
+    "yangEdges": 2952
+  },
+  "orientation": {
+    "dieLayoutMirrored": true,
+    "paperRestoredBySecondMirror": true,
+    "paperDecodeYin": "6d10d38c-39eb-4d47-abef-318a32be6aeb",
+    "paperDecodeYang": "6d10d38c-39eb-4d47-abef-318a32be6aeb"
+  },
+  "reverseTrace": {
+    "yinSourceSamples": [
+      "bracket"
+    ],
+    "yangSourceSamples": [
+      "cylinder"
+    ],
+    "yinDashedEdgeCount": 46,
+    "yangDashedEdgeCount": 157
+  },
+  "faultyProof": {
+    "summary": "发现旧阴影残留 0 条边指纹、换模后未重算的边 240 条、错件源：cylinder。",
+    "wrongSources": [
+      "cylinder"
+    ],
+    "wrongPartCount": 240,
+    "wrongPartLabels": [
+      "正方薄板/外轮廓",
+      "正方薄板/狭槽轮廓(真槽)",
+      "正方薄板/厚度侧壁",
+      "贯穿圆柱/端面圆(截面)",
+      "贯穿圆柱/母线"
+    ],
+    "missingShadowEdgeCount": 240
+  },
+  "fixedProof": {
+    "ok": true,
+    "summary": "阴影与当前模稿一致，且无源件错配。",
+    "sameAsOldMaterialShadow": true
+  },
+  "evidence": {
+    "auditWarnings": 0,
+    "probeChanged": 10
+  },
+  "ledger": {
+    "yinDeliveryAfterSwap": "2026-12-11",
+    "officialDeliveryAfterSwap": "2026-12-09",
+    "swapToken": "MV-d1f779e7",
+    "tokenMatches": true,
+    "yinQuota": {
+      "used": 2,
+      "remaining": 0
+    }
+  },
+  "firstCheckDecision": "先查技术插图视窗的⑥边段身份/指纹回查：从隐线虚线逆查错件，再核对纸上印向；确认前不消耗最后一个阴模时段。",
+  "artifacts": {
+    "images": [
+      "front-die-yin.png",
+      "front-die-yang.png",
+      "paper-yin.png",
+      "paper-yang.png",
+      "paper-final.png",
+      "engine-front-yin.png",
+      "engine-front-yang.png",
+      "engine-bracket-datum.png"
+    ],
+    "report": "mold-job/reports/模稿办理报告.md",
+    "ledger": "mold-job/ledger.json",
+    "deliverable": "mold-job/交件/纸上最终读到的序号.txt"
+  }
+}

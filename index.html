@@ -15,6 +15,7 @@
     <nav class="hashnav">
       <a href="#/bracket">技术插图视窗 · 两片板支架</a>
       <a href="#/cylinder">圆柱穿正方板</a>
+      <a href="#/mold">序号冲印 · 阴阳模稿</a>
       <a href="#/help">打开方式 / 验收说明</a>
     </nav>
   </header>
@@ -51,6 +52,7 @@
       <p>
         <a class="bigbtn" href="#/bracket">打开技术插图视窗 →</a>
         <a class="bigbtn ghost" href="#/cylinder">圆柱穿正方板（手画遮挡次序）</a>
+        <a class="bigbtn mold-entry" href="#/mold">序号冲印的阴阳模稿 →</a>
       </p>
     </div>
   </section>
@@ -140,8 +142,67 @@
     </div>
   </section>
 
+  <!-- 序号冲印的阴阳模稿（#/mold）：从技术插图视窗导航进入，复用仓库零件投影 -->
+  <section id="page-mold" class="page hidden">
+    <div class="mold-hero">
+      <h1>序号冲印的阴阳模稿</h1>
+      <p class="lead">
+        沿用仓库里的零件投影作为输入：<code>buildBracket()</code> 两片板支架是<strong>试冲阴模</strong>的旧材料，
+        <code>buildCylinderPlate()</code> 圆柱穿板是<strong>试冲阳模</strong>的源件（可在
+        <a href="#/cylinder">技术插图视窗 #/cylinder</a> 找到）。凹字模与凸字模在正面预览里同形，
+        模面字为镜像反字，经翻印接触二次镜像后，纸上才读到正向序号；阴为白文（红场留白）、阳为阳文（纸面深字），字义相反。
+      </p>
+      <div id="mold-serial-line" class="mold-serial-line"></div>
+      <div class="mold-firstcheck">
+        <b>先查哪一处：</b>先在下方「隐线虚线 fp 逆查」面板（对应技术插图视窗的
+        <b>⑥ 边段身份 / 指纹回查</b>）从虚线逆查错件——故障出样把 cylinder 误换入阴模却沿用 bracket 旧阴影；
+        撤错件、核对纸上印向之后，才允许消耗试冲阴模最后一个时段。已用的第 1 时段不可返还。
+      </div>
+    </div>
+
+    <div class="mold-grid mold-grid-stack">
+      <div class="mold-card">
+        <div class="badge">模面正面预览 · 阴阳同形（镜像模面）</div>
+        <canvas id="mold-front-canvas" width="1200" height="200"></canvas>
+        <div class="btn-row mold-btn-row">
+          <button id="mold-variant-yin" type="button">凹字模 · 阴（凹字槽）</button>
+          <button id="mold-variant-yang" type="button">凸字模 · 阳（凸字棱）</button>
+        </div>
+        <div id="mold-parity" class="mold-parity"></div>
+      </div>
+
+      <div class="mold-card">
+        <div class="badge">纸上印向 · 翻印二次镜像复原</div>
+        <canvas id="mold-paper-canvas" width="1200" height="200"></canvas>
+        <div id="mold-paper-read" class="mold-paper-read"></div>
+      </div>
+    </div>
+
+    <div class="mold-grid mold-grid-wide">
+      <div class="mold-card">
+        <div class="badge">隐线虚线逆查 · fp 内容指纹 → 仓库源件</div>
+        <canvas id="mold-engine-canvas" width="760" height="430"></canvas>
+        <div id="mold-banner"></div>
+        <div class="btn-row mold-btn-row wrap">
+          <button id="mold-goto-bracket" type="button">到视窗看支架 #/bracket</button>
+          <button id="mold-goto-cylinder" type="button">找阳模源件 #/cylinder</button>
+          <button id="mold-faulty-btn" type="button" class="danger">重演错件故障</button>
+          <button id="mold-fix-btn" type="button" class="primary">撤错件 · 阴模带旧材料继续</button>
+        </div>
+        <div id="mold-trace" class="mold-trace"></div>
+      </div>
+
+      <aside class="mold-side">
+        <div class="badge sm">办理机械核验</div>
+        <div id="mold-checks" class="mold-checks"></div>
+        <div class="badge sm">台账 · 额度与交期调换</div>
+        <div id="mold-ledger" class="mold-ledger"></div>
+      </aside>
+    </div>
+  </section>
+
   <footer class="footer">
-    隐线引擎为零依赖原生 ES Module · 几何核心由 <code>node tests/engine.test.js</code> 验证
+    隐线引擎为零依赖原生 ES Module · 几何核心由 <code>node tests/engine.test.js</code> 验证 · 模稿由 <code>node tests/mold.test.js</code> 验证
   </footer>
 
   <script type="module" src="./src/ui/app.js"></script>

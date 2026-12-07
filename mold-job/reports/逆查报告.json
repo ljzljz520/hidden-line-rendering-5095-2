@@ -1,0 +1,1505 @@
+{
+  "generatedBy": "src/mold/trace.js",
+  "yinTrial": {
+    "material": "bracket（仓库旧材料：两片板交叠支架投影）",
+    "view": {
+      "azim": 0.6,
+      "elev": 0.35
+    },
+    "dashedTrace": [
+      {
+        "edgeId": "e9163",
+        "label": "板A-带槽水平板/外轮廓",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/外轮廓"
+      },
+      {
+        "edgeId": "e9164",
+        "label": "板A-带槽水平板/外轮廓",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/外轮廓"
+      },
+      {
+        "edgeId": "e9165",
+        "label": "板A-带槽水平板/狭槽轮廓(真槽)",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/狭槽轮廓(真槽)"
+      },
+      {
+        "edgeId": "e9166",
+        "label": "板A-带槽水平板/外轮廓",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/外轮廓"
+      },
+      {
+        "edgeId": "e9167",
+        "label": "板A-带槽水平板/外轮廓",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/外轮廓"
+      },
+      {
+        "edgeId": "e9168",
+        "label": "板A-带槽水平板/外轮廓",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/外轮廓"
+      },
+      {
+        "edgeId": "e9169",
+        "label": "板A-带槽水平板/外轮廓",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/外轮廓"
+      },
+      {
+        "edgeId": "e9170",
+        "label": "板A-带槽水平板/狭槽轮廓(真槽)",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/狭槽轮廓(真槽)"
+      },
+      {
+        "edgeId": "e9171",
+        "label": "板A-带槽水平板/外轮廓",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/外轮廓"
+      },
+      {
+        "edgeId": "e9172",
+        "label": "板A-带槽水平板/外轮廓",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/外轮廓"
+      },
+      {
+        "edgeId": "e9173",
+        "label": "板A-带槽水平板/外轮廓",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/外轮廓"
+      },
+      {
+        "edgeId": "e9174",
+        "label": "板A-带槽水平板/狭槽轮廓(真槽)",
+        "hiddenFraction": 0.9412,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/狭槽轮廓(真槽)"
+      },
+      {
+        "edgeId": "e9176",
+        "label": "板A-带槽水平板/外轮廓",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/外轮廓"
+      },
+      {
+        "edgeId": "e9177",
+        "label": "板A-带槽水平板/狭槽轮廓(真槽)",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/狭槽轮廓(真槽)"
+      },
+      {
+        "edgeId": "e9178",
+        "label": "板A-带槽水平板/外轮廓",
+        "hiddenFraction": 0.36,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/外轮廓"
+      },
+      {
+        "edgeId": "e9179",
+        "label": "板A-带槽水平板/外轮廓",
+        "hiddenFraction": 0.0295,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/外轮廓"
+      },
+      {
+        "edgeId": "e9182",
+        "label": "板A-带槽水平板/狭槽轮廓(真槽)",
+        "hiddenFraction": 0.9,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/狭槽轮廓(真槽)"
+      },
+      {
+        "edgeId": "e9183",
+        "label": "板A-带槽水平板/外轮廓",
+        "hiddenFraction": 0.0295,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/外轮廓"
+      },
+      {
+        "edgeId": "e9184",
+        "label": "板A-带槽水平板/外轮廓",
+        "hiddenFraction": 0.0295,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/外轮廓"
+      },
+      {
+        "edgeId": "e9186",
+        "label": "板A-带槽水平板/狭槽轮廓(真槽)",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/狭槽轮廓(真槽)"
+      },
+      {
+        "edgeId": "e9187",
+        "label": "板A-带槽水平板/外轮廓",
+        "hiddenFraction": 0.3777,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/外轮廓"
+      },
+      {
+        "edgeId": "e9190",
+        "label": "板A-带槽水平板/狭槽轮廓(真槽)",
+        "hiddenFraction": 0.9,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/狭槽轮廓(真槽)"
+      },
+      {
+        "edgeId": "e9197",
+        "label": "板A-带槽水平板/厚度侧壁",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/厚度侧壁"
+      },
+      {
+        "edgeId": "e9198",
+        "label": "板A-带槽水平板/厚度侧壁",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/厚度侧壁"
+      },
+      {
+        "edgeId": "e9199",
+        "label": "板A-带槽水平板/厚度侧壁",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/厚度侧壁"
+      },
+      {
+        "edgeId": "e9202",
+        "label": "板A-带槽水平板/厚度侧壁",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/厚度侧壁"
+      },
+      {
+        "edgeId": "e9203",
+        "label": "板A-带槽水平板/厚度侧壁",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/厚度侧壁"
+      },
+      {
+        "edgeId": "e9204",
+        "label": "板A-带槽水平板/厚度侧壁",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/厚度侧壁"
+      },
+      {
+        "edgeId": "e9205",
+        "label": "板A-带槽水平板/厚度侧壁",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/厚度侧壁"
+      },
+      {
+        "edgeId": "e9206",
+        "label": "板A-带槽水平板/厚度侧壁",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/厚度侧壁"
+      },
+      {
+        "edgeId": "e9207",
+        "label": "板A-带槽水平板/厚度侧壁",
+        "hiddenFraction": 0.9,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/厚度侧壁"
+      },
+      {
+        "edgeId": "e9208",
+        "label": "板A-带槽水平板/厚度侧壁",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/厚度侧壁"
+      },
+      {
+        "edgeId": "e9209",
+        "label": "板A-带槽水平板/厚度侧壁",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板A-带槽水平板/厚度侧壁"
+      },
+      {
+        "edgeId": "e9215",
+        "label": "板B-竖直交叠板/棱边",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板B-竖直交叠板/棱边"
+      },
+      {
+        "edgeId": "e9216",
+        "label": "板B-竖直交叠板/棱边",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板B-竖直交叠板/棱边"
+      },
+      {
+        "edgeId": "e9217",
+        "label": "板B-竖直交叠板/棱边",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板B-竖直交叠板/棱边"
+      },
+      {
+        "edgeId": "e9218",
+        "label": "板B-竖直交叠板/棱边",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板B-竖直交叠板/棱边"
+      },
+      {
+        "edgeId": "e9219",
+        "label": "板B-竖直交叠板/棱边",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板B-竖直交叠板/棱边"
+      },
+      {
+        "edgeId": "e9220",
+        "label": "板B-竖直交叠板/棱边",
+        "hiddenFraction": 0.6667,
+        "sourceSample": "bracket",
+        "sourceLabel": "板B-竖直交叠板/棱边"
+      },
+      {
+        "edgeId": "e9221",
+        "label": "板B-竖直交叠板/棱边",
+        "hiddenFraction": 0.6667,
+        "sourceSample": "bracket",
+        "sourceLabel": "板B-竖直交叠板/棱边"
+      },
+      {
+        "edgeId": "e9222",
+        "label": "板B-竖直交叠板/棱边",
+        "hiddenFraction": 0.6667,
+        "sourceSample": "bracket",
+        "sourceLabel": "板B-竖直交叠板/棱边"
+      },
+      {
+        "edgeId": "e9223",
+        "label": "板B-竖直交叠板/棱边",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板B-竖直交叠板/棱边"
+      },
+      {
+        "edgeId": "e9224",
+        "label": "板B-竖直交叠板/棱边",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板B-竖直交叠板/棱边"
+      },
+      {
+        "edgeId": "e9225",
+        "label": "板B-竖直交叠板/棱边",
+        "hiddenFraction": 0.6667,
+        "sourceSample": "bracket",
+        "sourceLabel": "板B-竖直交叠板/棱边"
+      },
+      {
+        "edgeId": "e9226",
+        "label": "板B-竖直交叠板/棱边",
+        "hiddenFraction": 1,
+        "sourceSample": "bracket",
+        "sourceLabel": "板B-竖直交叠板/棱边"
+      },
+      {
+        "edgeId": "e9227",
+        "label": "板B-竖直交叠板/棱边",
+        "hiddenFraction": 0.4356,
+        "sourceSample": "bracket",
+        "sourceLabel": "板B-竖直交叠板/棱边"
+      }
+    ]
+  },
+  "yangTrial": {
+    "material": "cylinder（圆柱穿正方板投影，可从技术插图视窗 #/cylinder 打开源件）",
+    "view": {
+      "azim": 0.7,
+      "elev": 0.4
+    },
+    "dashedTrace": [
+      {
+        "edgeId": "e12181",
+        "label": "正方薄板/外轮廓",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/外轮廓"
+      },
+      {
+        "edgeId": "e12182",
+        "label": "正方薄板/外轮廓",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/外轮廓"
+      },
+      {
+        "edgeId": "e12183",
+        "label": "正方薄板/狭槽轮廓(真槽)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/狭槽轮廓(真槽)"
+      },
+      {
+        "edgeId": "e12184",
+        "label": "正方薄板/外轮廓",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/外轮廓"
+      },
+      {
+        "edgeId": "e12185",
+        "label": "正方薄板/外轮廓",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/外轮廓"
+      },
+      {
+        "edgeId": "e12186",
+        "label": "正方薄板/外轮廓",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/外轮廓"
+      },
+      {
+        "edgeId": "e12187",
+        "label": "正方薄板/外轮廓",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/外轮廓"
+      },
+      {
+        "edgeId": "e12188",
+        "label": "正方薄板/狭槽轮廓(真槽)",
+        "hiddenFraction": 0.7695,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/狭槽轮廓(真槽)"
+      },
+      {
+        "edgeId": "e12189",
+        "label": "正方薄板/外轮廓",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/外轮廓"
+      },
+      {
+        "edgeId": "e12190",
+        "label": "正方薄板/外轮廓",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/外轮廓"
+      },
+      {
+        "edgeId": "e12191",
+        "label": "正方薄板/外轮廓",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/外轮廓"
+      },
+      {
+        "edgeId": "e12192",
+        "label": "正方薄板/狭槽轮廓(真槽)",
+        "hiddenFraction": 0.8059,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/狭槽轮廓(真槽)"
+      },
+      {
+        "edgeId": "e12194",
+        "label": "正方薄板/外轮廓",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/外轮廓"
+      },
+      {
+        "edgeId": "e12195",
+        "label": "正方薄板/狭槽轮廓(真槽)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/狭槽轮廓(真槽)"
+      },
+      {
+        "edgeId": "e12201",
+        "label": "正方薄板/外轮廓",
+        "hiddenFraction": 0.189,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/外轮廓"
+      },
+      {
+        "edgeId": "e12202",
+        "label": "正方薄板/外轮廓",
+        "hiddenFraction": 0.1487,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/外轮廓"
+      },
+      {
+        "edgeId": "e12204",
+        "label": "正方薄板/狭槽轮廓(真槽)",
+        "hiddenFraction": 0.6797,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/狭槽轮廓(真槽)"
+      },
+      {
+        "edgeId": "e12208",
+        "label": "正方薄板/狭槽轮廓(真槽)",
+        "hiddenFraction": 0.7302,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/狭槽轮廓(真槽)"
+      },
+      {
+        "edgeId": "e12215",
+        "label": "正方薄板/厚度侧壁",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/厚度侧壁"
+      },
+      {
+        "edgeId": "e12216",
+        "label": "正方薄板/厚度侧壁",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/厚度侧壁"
+      },
+      {
+        "edgeId": "e12217",
+        "label": "正方薄板/厚度侧壁",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/厚度侧壁"
+      },
+      {
+        "edgeId": "e12220",
+        "label": "正方薄板/厚度侧壁",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/厚度侧壁"
+      },
+      {
+        "edgeId": "e12221",
+        "label": "正方薄板/厚度侧壁",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/厚度侧壁"
+      },
+      {
+        "edgeId": "e12222",
+        "label": "正方薄板/厚度侧壁",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/厚度侧壁"
+      },
+      {
+        "edgeId": "e12223",
+        "label": "正方薄板/厚度侧壁",
+        "hiddenFraction": 0.7621,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/厚度侧壁"
+      },
+      {
+        "edgeId": "e12224",
+        "label": "正方薄板/厚度侧壁",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/厚度侧壁"
+      },
+      {
+        "edgeId": "e12225",
+        "label": "正方薄板/厚度侧壁",
+        "hiddenFraction": 0.7302,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/厚度侧壁"
+      },
+      {
+        "edgeId": "e12226",
+        "label": "正方薄板/厚度侧壁",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/厚度侧壁"
+      },
+      {
+        "edgeId": "e12227",
+        "label": "正方薄板/厚度侧壁",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "正方薄板/厚度侧壁"
+      },
+      {
+        "edgeId": "e12229",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12230",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12231",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12232",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12235",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12236",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12238",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12239",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12240",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12242",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12244",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12245",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12246",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12248",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12250",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12251",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12252",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12254",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12256",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12257",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12258",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12260",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12262",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12263",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12264",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12266",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12268",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12269",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12270",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12272",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12274",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12275",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12276",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12278",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12280",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12281",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12282",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12284",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12286",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12287",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12288",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12290",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12292",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12293",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12294",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12296",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12298",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.3921,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12299",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12300",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12302",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12304",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.4777,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12305",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.4401,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12306",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12308",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12310",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.5413,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12311",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.509,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12312",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12314",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12316",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.5805,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12317",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.5586,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12318",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12320",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12322",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.5937,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12323",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.586,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12324",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12326",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12328",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.5805,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12329",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.5883,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12330",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12332",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12334",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.5413,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12335",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.5634,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12336",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12338",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12340",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.4777,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12341",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.5102,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12342",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12344",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12346",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.4239,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12347",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.4288,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12348",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12350",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12352",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.496,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12353",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.4627,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12354",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12356",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12358",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.5496,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12359",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.5217,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12360",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12362",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12364",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.5826,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12365",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.564,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12366",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12368",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12370",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.5937,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12371",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.5872,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12372",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12374",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12376",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.5826,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12377",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.5892,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12378",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12380",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12382",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.5496,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12383",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.5684,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12384",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12386",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12388",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.496,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12389",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.5241,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12390",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12392",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12394",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.4239,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12395",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 0.4569,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12396",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12398",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12400",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12401",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12402",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12404",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12406",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12407",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12408",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12410",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12412",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12413",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12414",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12416",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      },
+      {
+        "edgeId": "e12418",
+        "label": "贯穿圆柱/母线",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/母线"
+      },
+      {
+        "edgeId": "e12419",
+        "label": "贯穿圆柱/端面圆(截面)",
+        "hiddenFraction": 1,
+        "sourceSample": "cylinder",
+        "sourceLabel": "贯穿圆柱/端面圆(截面)"
+      }
+    ]
+  },
+  "faultyProof": {
+    "ok": false,
+    "summary": "发现旧阴影残留 0 条边指纹、换模后未重算的边 240 条、错件源：cylinder。",
+    "wrongSources": [
+      "cylinder"
+    ],
+    "wrongPartCount": 240,
+    "wrongPartSampleLabels": [
+      "正方薄板/外轮廓",
+      "正方薄板/狭槽轮廓(真槽)",
+      "正方薄板/厚度侧壁",
+      "贯穿圆柱/端面圆(截面)",
+      "贯穿圆柱/母线"
+    ],
+    "missingShadowEdgeCount": 240
+  },
+  "fixedProof": {
+    "ok": true,
+    "summary": "阴影与当前模稿一致，且无源件错配。",
+    "sameAsOldMaterialShadow": true,
+    "events": [
+      {
+        "seq": 1,
+        "type": "session-init",
+        "variant": "yin",
+        "materialKey": "bracket",
+        "insertKey": null
+      },
+      {
+        "seq": 2,
+        "type": "shadow-invalidated",
+        "reason": "local-insert-swap:cylinder"
+      },
+      {
+        "seq": 3,
+        "type": "local-insert-swap",
+        "insertKey": "cylinder",
+        "staleShadowCleared": true
+      },
+      {
+        "seq": 4,
+        "type": "shadow-recomputed",
+        "edges": 306,
+        "dashedEdges": 218
+      },
+      {
+        "seq": 5,
+        "type": "shadow-invalidated",
+        "reason": "revert-to-old-material:bracket"
+      },
+      {
+        "seq": 6,
+        "type": "revert-to-old-material",
+        "materialKey": "bracket"
+      },
+      {
+        "seq": 7,
+        "type": "shadow-recomputed",
+        "edges": 66,
+        "dashedEdges": 46
+      }
+    ]
+  }
+}

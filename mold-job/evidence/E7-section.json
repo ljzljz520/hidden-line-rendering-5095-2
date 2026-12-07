@@ -1,0 +1,566 @@
+[
+  {
+    "edgeId": "e9162",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": []
+  },
+  {
+    "edgeId": "e9163",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": [
+      [
+        0.041666666666666664,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9164",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": [
+      [
+        0,
+        0.9583333333333334
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9165",
+    "label": "板A-带槽水平板/狭槽轮廓(真槽)",
+    "hiddenIntervals": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9166",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": [
+      [
+        0,
+        0.9583333333333334
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9167",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": [
+      [
+        0.041666666666666664,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9168",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9169",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": [
+      [
+        0,
+        0.9583333333333334
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9170",
+    "label": "板A-带槽水平板/狭槽轮廓(真槽)",
+    "hiddenIntervals": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9171",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": [
+      [
+        0,
+        0.9583333333333334
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9172",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": [
+      [
+        0.041666666666666664,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9173",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9174",
+    "label": "板A-带槽水平板/狭槽轮廓(真槽)",
+    "hiddenIntervals": [
+      [
+        0,
+        0
+      ],
+      [
+        0.125,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9175",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": []
+  },
+  {
+    "edgeId": "e9176",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": [
+      [
+        0,
+        0.9583333333333334
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9177",
+    "label": "板A-带槽水平板/狭槽轮廓(真槽)",
+    "hiddenIntervals": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9178",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": [
+      [
+        0.6666666666666666,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9179",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9180",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": []
+  },
+  {
+    "edgeId": "e9181",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": []
+  },
+  {
+    "edgeId": "e9182",
+    "label": "板A-带槽水平板/狭槽轮廓(真槽)",
+    "hiddenIntervals": [
+      [
+        0.125,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9183",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": [
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9184",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9185",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": []
+  },
+  {
+    "edgeId": "e9186",
+    "label": "板A-带槽水平板/狭槽轮廓(真槽)",
+    "hiddenIntervals": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9187",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": [
+      [
+        0.5833333333333334,
+        0.9583333333333334
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9188",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": []
+  },
+  {
+    "edgeId": "e9189",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": []
+  },
+  {
+    "edgeId": "e9190",
+    "label": "板A-带槽水平板/狭槽轮廓(真槽)",
+    "hiddenIntervals": [
+      [
+        0,
+        0.875
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9191",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": []
+  },
+  {
+    "edgeId": "e9192",
+    "label": "板A-带槽水平板/外轮廓",
+    "hiddenIntervals": []
+  },
+  {
+    "edgeId": "e9193",
+    "label": "板A-带槽水平板/狭槽轮廓(真槽)",
+    "hiddenIntervals": []
+  },
+  {
+    "edgeId": "e9194",
+    "label": "板A-带槽水平板/厚度侧壁",
+    "hiddenIntervals": []
+  },
+  {
+    "edgeId": "e9195",
+    "label": "板A-带槽水平板/厚度侧壁",
+    "hiddenIntervals": []
+  },
+  {
+    "edgeId": "e9196",
+    "label": "板A-带槽水平板/厚度侧壁",
+    "hiddenIntervals": []
+  },
+  {
+    "edgeId": "e9197",
+    "label": "板A-带槽水平板/厚度侧壁",
+    "hiddenIntervals": [
+      [
+        0.041666666666666664,
+        0.9583333333333334
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9198",
+    "label": "板A-带槽水平板/厚度侧壁",
+    "hiddenIntervals": [
+      [
+        0.041666666666666664,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9199",
+    "label": "板A-带槽水平板/厚度侧壁",
+    "hiddenIntervals": [
+      [
+        0,
+        0.9583333333333334
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9200",
+    "label": "板A-带槽水平板/厚度侧壁",
+    "hiddenIntervals": []
+  },
+  {
+    "edgeId": "e9201",
+    "label": "板A-带槽水平板/厚度侧壁",
+    "hiddenIntervals": []
+  },
+  {
+    "edgeId": "e9202",
+    "label": "板A-带槽水平板/厚度侧壁",
+    "hiddenIntervals": [
+      [
+        0,
+        0.9583333333333334
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9203",
+    "label": "板A-带槽水平板/厚度侧壁",
+    "hiddenIntervals": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9204",
+    "label": "板A-带槽水平板/厚度侧壁",
+    "hiddenIntervals": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9205",
+    "label": "板A-带槽水平板/厚度侧壁",
+    "hiddenIntervals": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9206",
+    "label": "板A-带槽水平板/厚度侧壁",
+    "hiddenIntervals": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9207",
+    "label": "板A-带槽水平板/厚度侧壁",
+    "hiddenIntervals": [
+      [
+        0.125,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9208",
+    "label": "板A-带槽水平板/厚度侧壁",
+    "hiddenIntervals": [
+      [
+        0.041666666666666664,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9209",
+    "label": "板A-带槽水平板/厚度侧壁",
+    "hiddenIntervals": [
+      [
+        0.041666666666666664,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9210",
+    "label": "板B-竖直交叠板/棱边",
+    "hiddenIntervals": []
+  },
+  {
+    "edgeId": "e9211",
+    "label": "板B-竖直交叠板/棱边",
+    "hiddenIntervals": []
+  },
+  {
+    "edgeId": "e9212",
+    "label": "板B-竖直交叠板/棱边",
+    "hiddenIntervals": []
+  },
+  {
+    "edgeId": "e9213",
+    "label": "板B-竖直交叠板/棱边",
+    "hiddenIntervals": []
+  },
+  {
+    "edgeId": "e9214",
+    "label": "板B-竖直交叠板/棱边",
+    "hiddenIntervals": []
+  },
+  {
+    "edgeId": "e9215",
+    "label": "板B-竖直交叠板/棱边",
+    "hiddenIntervals": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9216",
+    "label": "板B-竖直交叠板/棱边",
+    "hiddenIntervals": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9217",
+    "label": "板B-竖直交叠板/棱边",
+    "hiddenIntervals": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9218",
+    "label": "板B-竖直交叠板/棱边",
+    "hiddenIntervals": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9219",
+    "label": "板B-竖直交叠板/棱边",
+    "hiddenIntervals": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9220",
+    "label": "板B-竖直交叠板/棱边",
+    "hiddenIntervals": [
+      [
+        0.375,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9221",
+    "label": "板B-竖直交叠板/棱边",
+    "hiddenIntervals": [
+      [
+        0,
+        0.625
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9222",
+    "label": "板B-竖直交叠板/棱边",
+    "hiddenIntervals": [
+      [
+        0,
+        0.625
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9223",
+    "label": "板B-竖直交叠板/棱边",
+    "hiddenIntervals": [
+      [
+        0.041666666666666664,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9224",
+    "label": "板B-竖直交叠板/棱边",
+    "hiddenIntervals": [
+      [
+        0,
+        0.9583333333333334
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9225",
+    "label": "板B-竖直交叠板/棱边",
+    "hiddenIntervals": [
+      [
+        0.375,
+        1
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9226",
+    "label": "板B-竖直交叠板/棱边",
+    "hiddenIntervals": [
+      [
+        0,
+        0.9583333333333334
+      ]
+    ]
+  },
+  {
+    "edgeId": "e9227",
+    "label": "板B-竖直交叠板/棱边",
+    "hiddenIntervals": [
+      [
+        0,
+        0.4166666666666667
+      ]
+    ]
+  }
+]

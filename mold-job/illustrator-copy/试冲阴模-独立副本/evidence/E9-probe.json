@@ -1,0 +1,55 @@
+{
+  "changedCount": 10,
+  "changes": [
+    {
+      "edgeId": "e9174",
+      "label": "板A-带槽水平板/狭槽轮廓(真槽)",
+      "fractionDelta": 0.0588
+    },
+    {
+      "edgeId": "e9181",
+      "label": "板A-带槽水平板/外轮廓",
+      "fractionDelta": 0.0019
+    },
+    {
+      "edgeId": "e9182",
+      "label": "板A-带槽水平板/狭槽轮廓(真槽)",
+      "fractionDelta": 0.1
+    },
+    {
+      "edgeId": "e9190",
+      "label": "板A-带槽水平板/狭槽轮廓(真槽)",
+      "fractionDelta": 0.1
+    },
+    {
+      "edgeId": "e9191",
+      "label": "板A-带槽水平板/外轮廓",
+      "fractionDelta": 0.0019
+    },
+    {
+      "edgeId": "e9193",
+      "label": "板A-带槽水平板/狭槽轮廓(真槽)",
+      "fractionDelta": 1
+    },
+    {
+      "edgeId": "e9202",
+      "label": "板A-带槽水平板/厚度侧壁",
+      "fractionDelta": 0
+    },
+    {
+      "edgeId": "e9207",
+      "label": "板A-带槽水平板/厚度侧壁",
+      "fractionDelta": 0.1
+    },
+    {
+      "edgeId": "e9208",
+      "label": "板A-带槽水平板/厚度侧壁",
+      "fractionDelta": 0
+    },
+    {
+      "edgeId": "e9209",
+      "label": "板A-带槽水平板/厚度侧壁",
+      "fractionDelta": 0
+    }
+  ]
+}

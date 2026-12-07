@@ -5,8 +5,14 @@
   "type": "module",
   "scripts": {
     "start": "python3 -m http.server 8000",
-    "test": "node tests/engine.test.js",
-    "test:ui": "node tests/ui.smoke.js"
+    "test": "node tests/engine.test.js && node tests/mold.test.js && node tests/ui.smoke.js && node tests/mold-ui.smoke.js",
+    "test:engine": "node tests/engine.test.js",
+    "test:mold": "node tests/mold.test.js",
+    "test:ui": "node tests/ui.smoke.js && node tests/mold-ui.smoke.js",
+    "mission": "node scripts/run-mission.js",
+    "swap:delivery": "node scripts/swap-delivery.js",
+    "copy:illustrator": "node scripts/make-illustrator-copy.js",
+    "verify:copy": "node scripts/verify-copy.js"
   },
   "license": "MIT"
 }

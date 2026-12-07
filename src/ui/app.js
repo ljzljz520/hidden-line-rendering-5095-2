@@ -5,6 +5,7 @@ import {
 } from '../hiddenline/hiddenline.js';
 import { FrameTracker, halfPixelProbe } from '../hiddenline/frameTracker.js';
 import { renderScene, renderScale, renderSectionStrip, pickAt, COLORS } from './render.js';
+import { initMoldPage } from './moldPage.js';
 
 const $ = (id) => document.getElementById(id);
 const state = {
@@ -228,11 +229,18 @@ function currentPageIsApp() {
 
 function route() {
   const hash = location.hash || '#/home';
+  const isMold = hash.startsWith('#/mold');
   const isApp = hash.startsWith('#/bracket') || hash.startsWith('#/cylinder');
-  $('page-home').classList.toggle('hidden', isApp);
+  $('page-home').classList.toggle('hidden', isApp || isMold);
   $('page-app').classList.toggle('hidden', !isApp);
-  if (hash.startsWith('#/cylinder')) loadSample('cylinder');
-  else if (hash.startsWith('#/bracket')) loadSample('bracket');
+  $('page-mold').classList.toggle('hidden', !isMold);
+  if (isMold) {
+    initMoldPage();
+  } else if (hash.startsWith('#/cylinder')) {
+    loadSample('cylinder');
+  } else if (hash.startsWith('#/bracket')) {
+    loadSample('bracket');
+  }
 }
 
 function fillHome() {

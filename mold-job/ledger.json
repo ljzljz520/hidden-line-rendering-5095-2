@@ -1,0 +1,121 @@
+{
+  "job": "序号冲印的阴阳模稿",
+  "serial": "6d10d38c-39eb-4d47-abef-318a32be6aeb",
+  "paperReadSerial": "6d10d38c-39eb-4d47-abef-318a32be6aeb",
+  "orientationCheck": {
+    "dieFace": "模面为镜像排版（正面预览读到反字）",
+    "paper": "翻印经接触镜像复原，纸上读到正向序号",
+    "verified": true
+  },
+  "assemblyDatum": {
+    "basis": "仓库零件投影：由两片板交叠的支架（bracket）",
+    "sourceSample": "bracket",
+    "view": {
+      "azim": 0.6,
+      "elev": 0.35
+    },
+    "datumEdgeLabel": "板A-带槽水平板/狭槽轮廓(真槽)",
+    "origin": [
+      0,
+      0,
+      0
+    ],
+    "recordedCommit": "d67f615389b3560133713787c0a613adb8274526",
+    "datumEpoch": 1796644434,
+    "datumTimeIso": "2026-12-07T11:53:54.000Z",
+    "handoverTimeIso": "2026-12-07T11:53:54.000Z"
+  },
+  "orders": [
+    {
+      "id": "试冲阴模",
+      "role": "yin-凹字模",
+      "sourceSample": "bracket",
+      "material": "仓库旧材料：buildBracket() 两片板支架投影（带旧阴影的首件出样）",
+      "quotaTotalSlots": 2,
+      "quotaUsed": 2,
+      "quotaRemaining": 0,
+      "quotaRefundable": false,
+      "deliveryDate": "2026-12-11",
+      "status": "末时段已用于确定阴阳补打；阴阳极性与纸上印向已核验",
+      "quotaEvents": [
+        {
+          "slot": 1,
+          "usedBy": "首次试冲阴模出样（局部误换圆柱错件、沿用旧阴影）",
+          "refundable": false
+        },
+        {
+          "slot": 2,
+          "usedBy": "补打一枚确定阴阳（纸印极性核验）",
+          "artifact": "mold-job/out/paper-final.png",
+          "refundable": false
+        }
+      ]
+    },
+    {
+      "id": "试冲阳模",
+      "role": "yang-凸字模",
+      "sourceSample": "cylinder",
+      "material": "buildCylinderPlate() 圆柱穿正方板投影；可从技术插图视窗 #/cylinder 找到源件",
+      "quotaTotalSlots": 1,
+      "quotaUsed": 0,
+      "quotaRemaining": 1,
+      "quotaRefundable": true,
+      "deliveryDate": "2026-12-10",
+      "status": "源件已可经指纹逆查在视窗定位",
+      "quotaEvents": []
+    },
+    {
+      "id": "正式编号",
+      "role": "official-正式编号",
+      "sourceSample": null,
+      "material": "留存的试冲阴模试料（原件 + 插画师独立副本）",
+      "quotaTotalSlots": 0,
+      "quotaUsed": 0,
+      "quotaRemaining": 0,
+      "quotaRefundable": false,
+      "deliveryDate": "2026-12-09",
+      "status": "待正式编号；不消耗阴模冲印时段，只接收留存试料",
+      "quotaEvents": []
+    }
+  ],
+  "clientRequests": [
+    {
+      "id": "req-definitive-yin-yang",
+      "text": "补打一枚确定阴阳",
+      "need": "用最后一个试冲阴模时段补打一枚，凭纸印极性/印向确定凹与凸",
+      "decision": "占用试冲阴模第 2 个（最后）时段，产物 mold-job/out/paper-final.png"
+    },
+    {
+      "id": "req-retain-trial",
+      "text": "留下试料给正式编号",
+      "need": "保留首次试冲阴模的旧材料与出样作为正式编号依据",
+      "decision": "原件不动，另制独立副本交技术插画师重办；不新增冲印"
+    }
+  ],
+  "firstCheck": {
+    "decision": "先查技术插图视窗的⑥边段身份/指纹回查：从隐线虚线逆查错件，再核对纸上印向；确认前不消耗最后一个阴模时段。",
+    "entry": "技术插图视窗 #/bracket 的⑥边段身份；模稿视窗 #/mold 的逆查面板",
+    "order": [
+      "1) 对隐线虚线按 fp 从错件逆查，定位误换入阴模的圆柱源件",
+      "2) 撤错件、让试冲阴模带 bracket 旧材料重算阴影（修复旧阴影）",
+      "3) 渲染纸印并做镜像复原，读出纸上最终序号",
+      "4) 用最后一个时段补打确定阴阳（paper-final）",
+      "5) 留存试料并制作插画师独立副本，按装配基准时刻对齐交接",
+      "6) 调换试冲阴模交期，用纸上序号核验令牌"
+    ]
+  },
+  "dateSwap": {
+    "applied": true,
+    "exchangedAtDatumEpoch": 1796644434,
+    "aId": "试冲阴模",
+    "aBefore": "2026-12-09",
+    "aAfter": "2026-12-11",
+    "bId": "正式编号",
+    "bBefore": "2026-12-11",
+    "bAfter": "2026-12-09",
+    "verifiedByPaperSerial": "6d10d38c-39eb-4d47-abef-318a32be6aeb",
+    "token": "MV-d1f779e7",
+    "tokenMatches": true,
+    "verifyTokenExpected": "MV-d1f779e7"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-12-07T11:53:54.000Z",
+  "allPassed": true,
+  "checks": {
+    "copySerialMatchesRecord": true,
+    "paperDecodeFromCopyStrokes": true,
+    "dieTrapIsReversed": true,
+    "handoverAlignedToDatum": true,
+    "evidencePresent": true,
+    "lostEvidenceExcluded": true,
+    "traceOnlyOldMaterial": true,
+    "redoReportWritten": true
+  },
+  "paperReadSerial": "6d10d38c-39eb-4d47-abef-318a32be6aeb"
+}

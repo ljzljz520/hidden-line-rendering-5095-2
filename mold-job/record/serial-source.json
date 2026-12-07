@@ -1,0 +1,8 @@
+{
+  "serial": "6d10d38c-39eb-4d47-abef-318a32be6aeb",
+  "source": "git log -1 --format=%s（solo-manager 快照记录提交）",
+  "commit": "d67f615389b3560133713787c0a613adb8274526",
+  "commitEpoch": 1796644434,
+  "commitTimeIso": "2026-12-07T11:53:54.000Z",
+  "matchesGitSubject": true
+}
